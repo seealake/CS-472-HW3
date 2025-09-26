@@ -65,5 +65,19 @@ header {
 div {
   margin: 0 0 1.5em;
 }
+/* Styling for footer */
+footer {
+  background-color: #f4f4f4; /* Light gray background for footer */
+  padding: 1em 0;
+  border-top: 2px solid #ccc;
+  text-align: center;
+  font-size: 0.875rem; /* Slightly smaller font size for footer */
+  color: #666; /* Lighter color for footer text */
+}
 
-#main { max-width: 75ch; margin-inline: auto; }
+img {
+  border-radius: 0.5em; /* Rounded corners for images */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for images */
+  width: 100%;
+    height: auto;
+}
