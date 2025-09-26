@@ -3,6 +3,7 @@ body {
     background-color: #eeecec; /* Using a light gray background*/
     color: #333; /* Dark gray text for better readability*/
     font-family: 'Calibri', cursive, sans-serif; /* Using a modern sans-serif font*/
+    line-height: 1.6; /* Improved line height for better readability */
 }
 a {
     color: #333;
@@ -14,3 +15,47 @@ a {
 }
 
 img, svg{max-width: 100%; height: auto;}
+
+/* Styling for headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Calibri', cursive, sans-serif; /* Consistent font for headings */
+  font-weight: bold;
+  line-height: 1.25;
+  margin: 0.75em 0 0.5em;
+  color: #0d0d0d; /* Darker color for headings */
+}
+
+h1 { font-weight: 900; }
+h2 { font-weight: 800; }
+h3 { font-weight: 700; }
+h4 { font-weight: 600; }
+h5, h6 { font-weight: 600; }
+/* Styling for paragraphs */
+p {
+  margin: 0 0 1.5em;
+  color: #4d4d4d; /* Slightly lighter color for paragraph text */
+}
+/* Styling for lists */
+ul, ol {
+  margin: 0 0 1.5em 2em;
+  padding: 0;
+  color: #4d4d4d; /* Slightly lighter color for list text */
+}
+li {
+  margin: 0.5em 0;
+}
+/* Styling for blockquotes */
+blockquote {
+  margin: 0 0 1.5em;
+  padding: 0.5em 1em;
+  border-left: 4rem solid #ccc;
+  background-color: #f9f9f9; /* Light background for blockquotes */
+  color: #666; /* Lighter color for blockquote text */
+}
+/* Styling for headers */
+header {
+  background-color: #f4f4f4; /* Light gray background for header */
+  padding: 1em 0;
+  border-bottom: 2px solid #ccc;
+    text-align: center;
+}
