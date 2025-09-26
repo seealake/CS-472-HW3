@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en"> <!--Changed lang attribute to "en" for English-->
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,16 +19,21 @@
         <a class="m-2" href="/blog.html">Blog</a>
       </p>
     </nav>
-    <section class="m-3">
-      <h6 class="display-1">Blog</h6>
-      <div style="border: 10px green dotted; text-align: right">
-        <h4>Back on Campus Again!</h4>
-        <p>September 1st, 2025</p>
-        <p>
-          I am excited to get a good look at that fancy new building, Morgridge
-          Hall!
-        </p>
-      </div>
+    <!-- Using <main> for the main content of the page -->
+    <main id="main" class="m-3">
+      <h1>Blog</h1>
+      <article class="card mb-3 border-3 border-dark">
+        <div class="card-body">
+          <h2 class="card-title h4">Back on Campus Again!</h2>
+          <p class="card-subtitle text-muted mb-2">
+            <time datetime="2025-09-01">September 1, 2025</time>
+          </p>
+          <p class="card-text">
+            I am excited to get a good look at that fancy new building, Morgridge Hall!
+          </p>
+        </div>
+      </article>
+
       <div style="border: 10px yellow dotted">
         <h1>Summer Internship</h1>
         <p>May 1st, 2025</p>
