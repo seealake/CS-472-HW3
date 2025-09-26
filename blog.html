@@ -22,11 +22,16 @@
     <!-- Using <main> for the main content of the page -->
     <main id="main" class="m-3">
       <h1>Blog</h1>
+      <!-- Using <article> for each blog post -->
+      <!--Using "card-body" for higher accessbility-->
+      <!--Add subtitle for date-->
+      <!-- Added margin-bottom to separate articles -->
+      <!-- Added border to articles for better visual separation -->
       <article class="card mb-3 border-3 border-dark">
         <div class="card-body">
           <h2 class="card-title h4">Back on Campus Again!</h2>
           <p class="card-subtitle text-muted mb-2">
-            <time datetime="2025-09-01">September 1, 2025</time>
+            <p>Septermber 1st, 2025</p>
           </p>
           <p class="card-text">
             I am excited to get a good look at that fancy new building, Morgridge Hall!
@@ -34,22 +39,33 @@
         </div>
       </article>
 
-      <div style="border: 10px yellow dotted">
-        <h1>Summer Internship</h1>
-        <p>May 1st, 2025</p>
-        <p>
-          I got a summer internship in Punxsutawney, Pennsylvania working on
-          burrowing-mammal-based weather forecasting. Wish me luck!
-        </p>
-      </div>
-      <div style="border: 10px red dotted">
-        <h3>My Favorite Holiday</h3>
-        <p>February 2nd, 2025</p>
-        <p>
-          I really love Groundhog Day. Me and my buddies watch the movie every
+      <article class="card mb-3 border-3 border-success">
+        <div class="card-body">
+          <h2 class="card-title h4">Summer Internship</h2>
+          <p class="card-subtitle text-muted mb-2">
+            <p>May 1st, 2025</p>
+          </p>
+          <p class="card-text">
+            I got a summer internship in Punxsutawney, Pennsylvania working on
+            burrowing-mammal-based weather forecasting. Wish me luck!
+          </p>
+        </div>
+      </article>
+
+      <article class="card mb-3 border-3 border-primary">
+        <div class="card-body">
+          <h2 class="card-title h4">My Favorite Holiday</h2>
+          <p class="card-subtitle text-muted mb-2">
+            <p>February 2nd, 2025</p>
+          </p>
+          <p class="card-text">
+            I really love Groundhog Day. Me and my buddies watch the movie every
           year.
-        </p>
-      </div>
+          </p>
+        </div>
+      </article>
+
+
     </section>
   </body>
 </html>
