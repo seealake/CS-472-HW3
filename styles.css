@@ -1,5 +1,5 @@
 body {
-    font-size: 4rem; 
+    font-size: 1rem; 
     background-color: #eeecec; /* Using a light gray background*/
     color: #333; /* Dark gray text for better readability*/
     font-family: 'Calibri', cursive, sans-serif; /* Using a modern sans-serif font*/
@@ -21,8 +21,9 @@ h1, h2, h3, h4, h5, h6 {
   font-family: 'Calibri', cursive, sans-serif; /* Consistent font for headings */
   font-weight: bold;
   line-height: 1.25;
-  margin: 0.75em 0 0.5em;
+  margin: 1em 0 0.75em;
   color: #0d0d0d; /* Darker color for headings */
+  font-size: 2rem; /* Inherit font size from body for consistency */
 }
 
 h1 { font-weight: 900; }
@@ -58,4 +59,9 @@ header {
   padding: 1em 0;
   border-bottom: 2px solid #ccc;
     text-align: center;
+}
+#main { max-width: 75ch; margin-inline: auto; }
+/* Styling for div */
+div {
+  margin: 0 0 1.5em;
 }
