@@ -1,12 +1,16 @@
 body {
-    font-size: 8px; 
-    background-color: #333; /* Low contrast background color */
-    font-family: 'Brush Script MT', cursive, sans-serif; /* Non-standard font */
+    font-size: 4rem; 
+    background-color: #eeecec; /* Using a light gray background*/
+    color: #333; /* Dark gray text for better readability*/
+    font-family: 'Calibri', cursive, sans-serif; /* Using a modern sans-serif font*/
 }
 a {
     color: #333;
-    text-decoration: none;
+    text-decoration: underline; /* Underline links for better visibility */
+    text-underline-offset: 0.2em; /* Slightly offset underline for better aesthetics */
 }
 .hidden {
     display: none; 
 }
+
+img, svg{max-width: 100%; height: auto;}
