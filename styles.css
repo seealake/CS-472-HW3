@@ -13,7 +13,9 @@ a {
 .hidden {
     display: none; 
 }
+title { font-size: 2rem; font-weight: 900; }
 
+/* Ensure images and SVGs are responsive */
 img, svg{max-width: 100%; height: auto;}
 
 /* Styling for headings */
