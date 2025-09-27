@@ -25,5 +25,19 @@ I changed the following...
  - List your
  - changes here!
  - ...
- Use "rem" instead of "px" to improve the layout
+ - Use "rem" instead of "px" to improve the layout.
+ - Set the document language to English.
+ - Improved readability and scannability by adding consistent spacing (e.g.mb-3) and strong, high-visibility borders (e.g.border-3) to separate posts for low-vision users.
+ - Added descriptive page titles for clarity in tabs and history.
+ - Introduced clear landmarks and a skip-target: consistent <nav> on every page and a <main id="main"> on the blog to support keyboard and screen-reader navigation.
+ - Replaced a distracting marquee.
+ - Added alternative text to all images and controlled dimensions responsively (with CSS support)
+ - Labeled the email input and made it required to satisfy form accessibility.
+ - Improved readability and contrast site-wide via CSS: higher-contrast text colors, increased line height, and a light page background.
+ - Enhanced scannability of blog entries with Bootstrap cards and larger borders.
+ - Increased link visibility by underlining anchors.
+ -
+ -
+ -
+
 
